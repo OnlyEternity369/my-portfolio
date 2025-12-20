@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - Sadiqov Rza</title>
+  <link rel="icon" type="image/png" href="./images/10k_StepsDaily.png">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="loader-overlay" id="loaderOverlay">
+    <div id="wifi-loader">
+      <svg class="circle-outer" viewBox="0 0 86 86">
+        <circle class="back" cx="43" cy="43" r="40"></circle>
+        <circle class="front" cx="43" cy="43" r="40"></circle>
+      </svg>
+      <svg class="circle-middle" viewBox="0 0 60 60">
+        <circle class="back" cx="30" cy="30" r="27"></circle>
+        <circle class="front" cx="30" cy="30" r="27"></circle>
+      </svg>
+      <svg class="circle-inner" viewBox="0 0 34 34">
+        <circle class="back" cx="17" cy="17" r="14"></circle>
+        <circle class="front" cx="17" cy="17" r="14"></circle>
+      </svg>
+      <div class="text" data-text="loading"></div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="logo">Sadiqov Rza</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Portfolio</a>
+      <a href="index.html#stack">My Stack</a>
+      <a href="writings.html">Writings</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1>Resume</h1>
+      <p class="page-subtitle">My professional background and qualifications.</p>
+    </section>
+
+    <section class="section">
+      <!-- Registration Form -->
+      <div id="resumeFormContainer" class="resume-form-container">
+        <form class="form" id="resumeForm">
+          <p class="title">Resume Access</p>
+          <p class="message">Please provide your information to access and download my resume.</p>
+          <label>
+            <input class="input" type="text" placeholder="" required>
+            <span>Name</span>
+          </label>
+          <label>
+            <input class="input" type="email" placeholder="" required>
+            <span>Email</span>
+          </label>
+          <label>
+            <input class="input" type="text" placeholder="" required>
+            <span>Company/Organization</span>
+          </label>
+          <button class="submit" type="submit">Access Resume</button>
+          <p class="signin">Already registered? <a href="#" id="showResumeLink">View Resume</a></p>
+        </form>
+      </div>
+
+      <!-- Resume Content (Hidden Initially) -->
+      <div class="resume-content" id="resumeContent" style="display: none;">
+        <div class="resume-section">
+          <h2>Contact Information</h2>
+          <div class="resume-item">
+            <p><strong>Name:</strong> Rza Sadiqov</p>
+            <p><strong>Location:</strong> Baku, BA AZ 1111</p>
+            <p><strong>Phone:</strong> 0516331311</p>
+            <p><strong>Email:</strong> s-rza17@mail.ru</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/OnlyEternity369" target="_blank" rel="noopener noreferrer">github.com/OnlyEternity369</a></p>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h2>Summary</h2>
+          <div class="resume-item">
+            <p>Results-driven professional with a background in web development and data analysis. Strong critical thinking and leadership skills contribute to successful project outcomes. Eager to leverage expertise in a collaborative environment to enhance team performance and achieve organizational goals.</p>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h2>Education</h2>
+          <div class="resume-item">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p class="resume-meta">ADA University, Ganjlik</p>
+            <p class="resume-meta">Expected June 2030</p>
+            <ul class="resume-list">
+              <li>Member of the Sports Club</li>
+              <li>Member of ADA University Yoga management</li>
+              <li>Participated in the Hour of AI event as an instructor</li>
+              <li>Academic Achievements and Honors: Certificate for being Chemistry instructor on the Independent Student Day at ADA School (15 May 2024)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h2>Skills</h2>
+          <div class="resume-item">
+            <ul class="resume-list">
+              <li>Web development</li>
+              <li>Programming languages</li>
+              <li>Data analysis</li>
+              <li>Project management</li>
+              <li>Team collaboration</li>
+              <li>Problem solving</li>
+              <li>Critical thinking</li>
+              <li>Leadership</li>
+              <li>Microsoft Office</li>
+              <li>Multitasking Abilities</li>
+              <li>Attention to detail</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h2>Languages</h2>
+          <div class="resume-item">
+            <ul class="resume-list">
+              <li><strong>English:</strong> B2 (Upper Intermediate)</li>
+              <li><strong>Russian:</strong> B2 (Upper Intermediate)</li>
+              <li><strong>Azerbaijani:</strong> Native</li>
+              <li><strong>Turkish:</strong> B1 (Intermediate)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h2>Projects</h2>
+          <div class="resume-item">
+            <h3>Personal Portfolio Website</h3>
+            <p class="resume-meta">SITE 1101 Course Project • 2025</p>
+            <p>Built a fully responsive portfolio website using HTML, CSS, and JavaScript. Features modern design, smooth animations, and mobile-first approach.</p>
+          </div>
+          <div class="resume-item">
+            <h3>Hour of Code/AI Event</h3>
+            <p class="resume-meta">Community Outreach • 2024</p>
+            <p>Organized and taught an educational coding workshop, creating materials and delivering the session to external participants.</p>
+          </div>
+          <div class="resume-item">
+            <h3>Logic Gates Hardware Project</h3>
+            <p class="resume-meta">Hardware Lab • 2024</p>
+            <p>Built and documented basic logic gates (NOT, AND, OR) using transistors on a breadboard, including comprehensive documentation and video demonstration.</p>
+          </div>
+        </div>
+
+        <div class="resume-actions">
+          <a href="#" class="btn primary" onclick="window.print(); return false;"><i class="fas fa-print"></i> Print Resume</a>
+          <a href="./Rza_Sadiqov_Resume.pdf" class="btn ghost" id="downloadResumeBtn" download="Rza_Sadiqov_Resume.pdf"><i class="fas fa-download"></i> Download PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 Sadiqov Rza</div>
+    <div class="footer-links">
+      <a href="https://github.com/OnlyEternity369" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/rzanaldo_17/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://www.codecademy.com/profiles/Correspondency" target="_blank" rel="noopener noreferrer" aria-label="Codecademy Profile"><i class="fas fa-code"></i> Codecademy</a>
+      <a href="https://github.com/OnlyEternity369/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Website Repository"><i class="fas fa-code-branch"></i> Site Repo</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>
+

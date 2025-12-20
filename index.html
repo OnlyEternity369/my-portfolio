@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadiqov Rza - Computer Science Student</title>
+  <link rel="icon" type="image/png" href="./images/10k_StepsDaily.png">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="loader-overlay" id="loaderOverlay">
+    <div id="wifi-loader">
+      <svg class="circle-outer" viewBox="0 0 86 86">
+        <circle class="back" cx="43" cy="43" r="40"></circle>
+        <circle class="front" cx="43" cy="43" r="40"></circle>
+      </svg>
+      <svg class="circle-middle" viewBox="0 0 60 60">
+        <circle class="back" cx="30" cy="30" r="27"></circle>
+        <circle class="front" cx="30" cy="30" r="27"></circle>
+      </svg>
+      <svg class="circle-inner" viewBox="0 0 34 34">
+        <circle class="back" cx="17" cy="17" r="14"></circle>
+        <circle class="front" cx="17" cy="17" r="14"></circle>
+      </svg>
+      <div class="text" data-text="loading"></div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="logo">Sadiqov Rza</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Portfolio</a>
+      <a href="index.html#stack">My Stack</a>
+      <a href="writings.html">Writings</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Sadiqov Rza</h1>
+      <p class="subtitle">A dedicated Computer Science student building foundational skills in web development, programming, and information systems. Currently exploring full-stack technologies and cloud basics.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="projects.html">View Projects</a>
+        <a class="btn ghost" href="about.html">About Me</a>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-header">
+        <h2>About</h2>
+        <p>Background, education, and what I'm focused on now.</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>Background</h3>
+          <p>A dedicated Computer Science student at ADA University, building foundational skills in web development, programming, and information systems. Currently exploring full-stack technologies and cloud basics while maintaining a strong interest in cybersecurity fundamentals.</p>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li>B.Sc. in Computer Science — ADA University — In Progress</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git/GitHub</li>
+            <li>Python</li>
+            <li>Responsive Web Design</li>
+            <li>Cybersecurity Basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-header">
+        <h2>Portfolio</h2>
+        <p>Selected work including projects from my coursework.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card fade-in">
+          <div class="card-image-placeholder">
+            <span>Project Screenshot</span>
+          </div>
+          <div class="card-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>This current portfolio website project for my Principles of Information Systems (SITE 1101) course. Built with HTML, CSS, and JavaScript, featuring a clean, modern, and fully responsive design.</p>
+            <a class="text-link" href="https://github.com/OnlyEternity369/my-portfolio" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </div>
+        </article>
+        <article class="card fade-in">
+          <div class="card-image-placeholder">
+            <span>Project Screenshot</span>
+          </div>
+          <div class="card-body">
+            <h3>Hour of Code/AI Event</h3>
+            <p>Community outreach project where I organized and taught an "Hour of Code/AI" event to an external group, recorded a video of the session, and submitted a comprehensive report.</p>
+            <a class="text-link" href="https://youtu.be/EIIVz59Obtg?si=M_tP5nxmobIy8CLs" target="_blank" rel="noopener noreferrer">Watch Video →</a>
+          </div>
+        </article>
+        <article class="card fade-in">
+          <div class="card-image-placeholder">
+            <span>Project Screenshot</span>
+          </div>
+          <div class="card-body">
+            <h3>Logic Gates Hardware Project</h3>
+            <p>Hardware project where I built basic logic gates (NOT, AND, OR) using transistors on a breadboard in a lab, documented the process, and created a demonstration video.</p>
+            <a class="text-link" href="https://youtu.be/g2atlYtcfGo?si=OfmCSFZUM8eTcSOJ" target="_blank" rel="noopener noreferrer">Watch Video →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stack" id="stack">
+      <div class="section-header">
+        <h2>My Stack</h2>
+        <p>Tools and technologies I use regularly.</p>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#E34F26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/>
+              <path fill="#EF652A" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/>
+              <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 40.68l-.061.017-14.327-3.87-.934-10.471H35.683l1.845 20.687 26.472 7.346z"/>
+              <path fill="#FFF" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l26.498-7.347.208-2.325 3.293-36.916.347-3.692h-3.716zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/>
+            </svg>
+          </div>
+          <div class="stack-label">HTML5</div>
+        </div>
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#1572B6" d="M19.067 0h89.866l-8.21 92.493-36.723 10.176-36.706-10.176z"/>
+              <path fill="#33A9DC" d="M64 8.954v100.523l29.792-8.248 7.006-78.736z"/>
+              <path fill="#FFF" d="M64 36.954H29.929l.603 6.778H64v-6.778zm0-18.028H24.592l.604 6.778H64v-6.778zM64 69.49l-.049.014-15.84-4.28-.99-11.094H33.816l1.94 21.76 28.194 7.82.049-.014z"/>
+              <path fill="#EBEBEB" d="M64 36.954v6.778h16.947l-.151 1.694-1.6 17.849H64v6.778h28.755l-.272 3.012-2.612 29.24-15.84 4.28v-7.82l-12.283-3.4-.8-8.954H33.816l1.303 14.608 28.194 7.82 28.194-7.82 3.868-43.308H64v-6.778h33.816l.272-3.012.604-6.778H64v-6.778h45.416l.272-3.012L110.933 0H64v36.954z"/>
+            </svg>
+          </div>
+          <div class="stack-label">CSS3</div>
+        </div>
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"/>
+              <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.402-3.498 9.169-5.809-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.742-8.877 5.355-5.402 5.402-3.816 13.938 2.237 17.269 7.769 3.498 19.235 5.926 19.235 14.646 0 7.769-6.902 10.508-16.201 10.508-13.938 0-21.508-3.498-27.875-7.769l4.355-7.012c6.129 3.249 12.993 5.926 23.404 5.926 5.498 0 10.508-1.381 14.193-3.629 2.237-1.381 3.498-3.249 4.118-5.498l-9.169 5.809zm-40.355-41.91c-.452-1.129-.678-2.237-.678-3.249 0-2.237 1.381-4.118 3.629-5.355 2.237-1.129 5.498-1.761 9.169-1.381l3.249.452c3.249.452 6.129 1.381 7.925 2.742 1.761 1.381 2.642 3.249 2.642 5.498 0 5.498-3.629 8.877-10.508 10.508-1.129.226-2.237.452-3.249.678-1.129.226-2.237.452-3.249.678z"/>
+            </svg>
+          </div>
+          <div class="stack-label">JavaScript</div>
+        </div>
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#F05032" d="M124.737 58.378L69.621 3.264c-3.172-3.174-8.32-3.174-11.497 0L3.264 58.378c-3.174 3.176-3.174 8.32 0 11.497l55.859 55.859c1.592 1.59 3.66 2.369 5.749 2.369 2.084 0 4.154-.779 5.748-2.369l55.859-55.859c3.174-3.176 3.174-8.32 0-11.497zM70.666 100.85c-1.666 1.666-4.412 1.666-6.078 0L27.15 63.41c-1.666-1.666-1.666-4.412 0-6.078L64.588 19.9c.832-.832 1.936-1.248 3.039-1.248s2.207.416 3.039 1.248l37.438 37.432c1.666 1.666 1.666 4.412 0 6.078L70.666 100.85zm-2.539-14.65c-.832.832-1.936 1.248-3.039 1.248s-2.207-.416-3.039-1.248c-.832-.832-1.248-1.936-1.248-3.039s.416-2.207 1.248-3.039c.832-.832 1.936-1.248 3.039-1.248s2.207.416 3.039 1.248c.832.832 1.248 1.936 1.248 3.039s-.416 2.207-1.248 3.039zm-8.117-8.117c-.832.832-1.936 1.248-3.039 1.248s-2.207-.416-3.039-1.248c-.832-.832-1.248-1.936-1.248-3.039s.416-2.207 1.248-3.039c.832-.832 1.936-1.248 3.039-1.248s2.207.416 3.039 1.248c.832.832 1.248 1.936 1.248 3.039s-.416 2.207-1.248 3.039z"/>
+            </svg>
+          </div>
+          <div class="stack-label">Git</div>
+        </div>
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#181717" d="M64 1.27C28.7 1.27 0 29.97 0 65.27c0 28.82 18.7 53.25 44.65 61.82 3.26.6 4.45-1.42 4.45-3.15 0-1.56-.06-5.69-.09-11.17-18.15 3.94-22-8.75-22-8.75-2.97-7.54-7.25-9.55-7.25-9.55-5.93-4.06.45-3.98.45-3.98 6.56.46 10.01 6.74 10.01 6.74 5.82 9.98 15.27 7.1 19.01 5.43.59-4.22 2.28-7.1 4.15-8.73-14.52-1.65-29.78-7.26-29.78-32.33 0-7.14 2.55-12.98 6.74-17.56-.68-1.65-2.92-8.28.64-17.25 0 0 5.49-1.75 18 6.7 5.22-1.45 10.82-2.18 16.38-2.2 5.56.02 11.16.75 16.38 2.2 12.51-8.45 18-6.7 18-6.7 3.56 8.97 1.32 15.6.64 17.25 4.19 4.58 6.74 10.42 6.74 17.56 0 25.12-15.27 30.66-29.81 32.28 2.34 2.03 4.43 6.01 4.43 12.11 0 8.74-.08 15.78-.08 17.92 0 1.75 1.17 3.78 4.48 3.14C109.3 118.52 128 94.09 128 65.27 128 29.97 99.3 1.27 64 1.27z"/>
+            </svg>
+          </div>
+          <div class="stack-label">GitHub</div>
+        </div>
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#3776AB" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-9.02 5.71-9.02 9.02v5.993c0 7.766 3.475 9.02 9.02 9.02h8.893v-8.893c0-7.766 3.475-9.02 9.02-9.02h24.693c5.71 0 9.02 3.475 9.02 9.02v8.893h8.893c7.766 0 9.02-3.475 9.02-9.02V38.97c0-7.766-3.475-9.02-9.02-9.02H63.39V26.82h24.693c7.766 0 9.02-3.475 9.02-9.02V12.833c0-7.766-3.475-9.02-9.02-9.02H63.39zm-64 36.022h24.693c7.766 0 9.02 3.475 9.02 9.02v8.893h8.893c7.766 0 9.02 3.475 9.02 9.02v5.993c0 7.766-3.475 9.02-9.02 9.02H9.02c-7.766 0-9.02-3.475-9.02-9.02V47.023c0-7.766 3.475-9.02 9.02-9.02zm64 0h24.693c7.766 0 9.02 3.475 9.02 9.02v5.993c0 7.766-3.475 9.02-9.02 9.02H63.39c-7.766 0-9.02-3.475-9.02-9.02v-5.993c0-7.766 3.475-9.02 9.02-9.02z"/>
+              <path fill="#FFD43B" d="M63.391 38.97h24.693c7.766 0 9.02 3.475 9.02 9.02v5.993c0 7.766-3.475 9.02-9.02 9.02H63.39c-7.766 0-9.02-3.475-9.02-9.02v-5.993c0-7.766 3.475-9.02 9.02-9.02z"/>
+            </svg>
+          </div>
+          <div class="stack-label">Python</div>
+        </div>
+        <div class="stack-item fade-in">
+          <div class="stack-icon">
+            <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#007ACC" d="M95.2 26.344c-1.343-3.375-4.875-5.656-8.656-5.656H41.456c-3.781 0-7.313 2.281-8.656 5.656L16 50.344v55.312c0 4.406 3.594 8 8 8h80c4.406 0 8-3.594 8-8V50.344l-16.8-24z"/>
+              <path fill="#1F9CF0" d="M40 34h48c2.209 0 4 1.791 4 4v48H36V38c0-2.209 1.791-4 4-4z"/>
+              <path fill="#FFF" d="M55.637 55.41c-1.33 0-2.41 1.077-2.41 2.41 0 1.33 1.08 2.41 2.41 2.41 1.33 0 2.41-1.08 2.41-2.41 0-1.333-1.08-2.41-2.41-2.41zm16.726 0c-1.33 0-2.41 1.077-2.41 2.41 0 1.33 1.08 2.41 2.41 2.41 1.33 0 2.41-1.08 2.41-2.41 0-1.333-1.08-2.41-2.41-2.41z"/>
+            </svg>
+          </div>
+          <div class="stack-label">VS Code</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 Sadiqov Rza</div>
+    <div class="footer-links">
+      <a href="https://github.com/OnlyEternity369" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.instagram.com/rzanaldo_17/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://www.codecademy.com/profiles/Correspondency" target="_blank" rel="noopener noreferrer" aria-label="Codecademy Profile"><i class="fas fa-code"></i> Codecademy</a>
+      <a href="https://github.com/OnlyEternity369/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Website Repository"><i class="fas fa-code-branch"></i> Site Repo</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>
